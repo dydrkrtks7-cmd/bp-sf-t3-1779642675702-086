@@ -1,5 +1,13 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://sf-t3-1779642675702-086.maphoshirts.com/sitemap.xml
+
 Sitemap: https://hwagok-review-zone.maphoshirts.com/sitemap.xml
 Sitemap: https://hwagok-review-zone.maphoshirts.com/sitemap-pages.xml
